@@ -7,4 +7,5 @@ Here you'll find interactive resources designed to make
 English learning engaging and accessible.
 (https://randahassanen2021-web.github.io/Engl-sh-s-Fun-w-th-Randa/#irregular)
 (https://randahassanen2021-web.github.io/randahassanen2021/)
-![Banner] (Dr.Randa'sEducationalHub.jpeg)
+![Banner](Dr.Randa'sEducationalHub.jpeg)
+
